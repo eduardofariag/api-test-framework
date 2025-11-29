@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "BasicGetExample",
+            "request": "launch",
+            "mainClass": "com.eduardograngeiro.apitest.examples.BasicGetExample",
+            "projectName": "api-test-framework",
+            "classPaths": [
+                "$Auto"
+            ],
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "CompleteReportExample",
+            "request": "launch",
+            "mainClass": "com.eduardograngeiro.apitest.examples.CompleteReportExample",
+            "projectName": "api-test-framework",
+            "classPaths": [
+                "$Auto"
+            ],
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "LoadTestExample",
+            "request": "launch",
+            "mainClass": "com.eduardograngeiro.apitest.examples.LoadTestExample",
+            "projectName": "api-test-framework",
+            "classPaths": [
+                "$Auto"
+            ],
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        }
+    ]
+}
